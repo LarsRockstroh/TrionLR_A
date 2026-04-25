@@ -1,0 +1,85 @@
+21318679903018
+FootprintLib
+C_0603
+Capacitor 0603 (1608 metric), IPC-7351B Nominal
+
+0
+2
+2
+FootprintLib
+L_2510
+Inductor 2510 (2.5x2.0mm), IPC-7351B, e.g. TDK TMS252012ALM
+
+0
+2
+2
+FootprintLib
+L_2520
+Inductor 2520 (2.5x2.0mm), IPC-7351B, e.g. TDK TMS252012ALM
+
+0
+2
+2
+FootprintLib
+Pinheader127_15
+Pin Header 1.27mm pitch, 15 pins, single row, through-hole, e.g. ADAM TECH HPH1-A-15-UA
+
+0
+15
+15
+FootprintLib
+SIT1602xxx1
+SiTime SIT1602 MEMS Oscillator, 4L PQFN 2.0x2.5mm, landscape orientation
+
+0
+4
+4
+FootprintLib
+T20Q100
+Efinix Trion T20Q100, LQFP-100, 14x14mm body, 0.5mm pitch
+
+0
+100
+100
+FootprintLib
+TLV755DBV
+TLV755DBV, SOT-23-5, IPC-7351B
+
+0
+5
+5
+FootprintLib
+TPS62DDC
+TPS62DDC, SOT-23-6 DDC, Buck Converter, Body 1.30x2.90mm
+
+0
+6
+6
+FootprintLib
+USB4110
+GCT USB4110-GF-A, USB 2.0 Type-C Receptacle, SMT Top Mount
+
+0
+16
+13
+FootprintLib
+USBLC6-2SC6
+USBLC6-2SC6, SOT-23-6L, ESD Protection, Body 1.60x3.00mm
+
+0
+6
+6
+FootprintLib
+W2A_4x
+Capacitor Array 4x, KYOCERA AVX W2A 0508, Body 1.30x2.10mm, e.g. W2A4YC104MAT2A
+
+0
+8
+8
+FootprintLib
+YC124_4x
+Resistor Array 4x 0402, YC124, 0804 Convex Long Side Terminals, Body 2.00x1.00mm
+
+0
+8
+8

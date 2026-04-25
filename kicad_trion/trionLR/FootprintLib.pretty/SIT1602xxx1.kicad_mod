@@ -1,0 +1,132 @@
+(footprint "SIT1602xxx1"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SiTime SIT1602 MEMS Oscillator, 4L PQFN 2.0x2.5mm, landscape orientation")
+	(property "Reference" "REF**"
+		(at 0 -2 0)
+		(layer "F.SilkS")
+		(uuid "6882c54c-b8ca-4243-a394-a987cf1a5585")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SIT1602xxx1"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(uuid "3bda40e0-7919-44e8-a32b-dd79756d2c30")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ce7b8c38-7ba4-40d2-9717-f42a9a27535b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "66b8c05e-fb62-4320-8115-890cd34d1b3b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -1.75 1.2)
+		(end -1.75 0.3)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7188df70-e7c7-41eb-a611-95639772931a")
+	)
+	(fp_line
+		(start -1.45 1.5)
+		(end -0.45 1.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9e64b290-acd3-4883-b978-a8e0f0f8bb9f")
+	)
+	(fp_rect
+		(start -1.75 -1.5)
+		(end 1.75 1.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a6dfd901-0e98-4d7b-8ecd-01e89d9160b2")
+	)
+	(fp_rect
+		(start -1.25 -1)
+		(end 1.25 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "d502e6d0-e166-4da9-b55d-f31051bd04bd")
+	)
+	(fp_poly
+		(pts
+			(xy -1.25 0.65) (xy -0.95 1) (xy -1.25 1)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "267bc20b-139c-4058-af0e-663f2e558c31")
+	)
+	(pad "1" smd rect
+		(at -0.95 0.75)
+		(size 1.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6b76b785-1974-4085-b14f-a12708e6a1b2")
+	)
+	(pad "2" smd rect
+		(at 0.95 0.75)
+		(size 1.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "068e05bc-467e-4744-b246-d40dc70898ed")
+	)
+	(pad "3" smd rect
+		(at 0.95 -0.75)
+		(size 1.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a275e973-69ad-4230-b23a-052bb0679251")
+	)
+	(pad "4" smd rect
+		(at -0.95 -0.75)
+		(size 1.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "44ecda29-5558-4cc7-b429-698869d06c4e")
+	)
+	(embedded_fonts no)
+)
