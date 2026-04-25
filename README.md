@@ -7,7 +7,7 @@
 * 23mm x 27mm PCB, only 37 parts
 * BOM cost: 16 EUR (incl. PCB, FPGA, pinheader; MOQ 20; digikey)
 * DCDC 1V2, LDO 3V3, 32x 100nF decouple, 3x BLM18
-* USB-FS (booloader planned), 2x LED, 2x pinheader (15pin 1.27mm, breadboard-compatible, 1x incl. programming, 1x PMOD-compatible pinout)
+* USB-FS (bootloader planned), 2x LED, 2x pinheader (15pin 1.27mm, breadboard-compatible, 1x incl. programming, 1x PMOD-compatible pinout)
 * Power-up and CRESET_N sequencing, USB diodes/ESD components
 * Isolated PLL supply, dedicated bank for PLLin, isolated OSC supply
 * Your favorite #AI tool can analyze the Markdown and provide diagrams of the circuits
